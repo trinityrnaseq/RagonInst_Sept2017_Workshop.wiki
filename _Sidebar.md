@@ -1,11 +1,9 @@
-*  [Data overview and setup](data_overview_and_setup) 
-*  [FASTQC, Trimmomatic, and Normalization](fastqc_trimmomatic_normalization)
-*  [Trinity Assembly](trinity_assembly)
-*  [Expression quantification](expression_quantification)
-*  [Assembly QC](assembly_quality_assessment)
-*  [Samples and replicates QC](sample_and_replicate_QC)
-*  [Differential expression](diff_expression)
-*  [Expression profiling](expression_profiling)
-*  [Functional annotation](functional_annotation)
-*  [Trinotate and TrinotateWeb](trinotate)
-*  [Functional enrichment](functional_enrichment)
+*  [Intro to transcriptomics and assembly](Home.md)
+*  Genome-free de novo transcriptome assembly using Trinity
+   *  [Data overview and setup](data_overview_and_setup) 
+   *  [RNA-Seq Quality Assessment](fastqc_trimmomatic_normalization)
+   *  [Trinity De novo Assembly](trinity_assembly)
+   *  [Expression quantification](expression_quantification)
+   *  [Assembly QC](assembly_quality_assessment)
+*  Genome-guided trancriptome assembly using StringTie and Trinity
+   
