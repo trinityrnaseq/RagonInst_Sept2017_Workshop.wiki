@@ -1,4 +1,4 @@
-*  [Intro to transcriptomics and assembly](Home.md)
+*  [Intro to transcriptomics and assembly](Home)
 *  Genome-free de novo transcriptome assembly using Trinity
    *  [Data overview and setup](data_overview_and_setup) 
    *  [RNA-Seq Quality Assessment](fastqc_trimmomatic_normalization)
