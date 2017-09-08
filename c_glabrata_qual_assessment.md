@@ -35,41 +35,6 @@ You should see a report like so:
 
 <img src="images/fastqc_report.png" width=600 />
 
-
-## Quality trimming
-
-In the event that quality trimming is required, we recommend using the Trimmomatic software. According to MacManes (2014), light trimming of reads at or below Phred=5 scores can improve upon the final transcriptome assembly.  For example purposes, simply to demonstrate the effects of trimming on this high quality data set, we'll restrict it to the high value of 36, which should remove those initial bases with quality values < 36 and we should see the results of this in a subsequent run of fastqc on the trimmed reads.
-
-Just to get some experience in running Trimmomatic, try executing it on our sample data as follows:
-
-      % java -jar $TRINITY_HOME/trinity-plugins/Trimmomatic/trimmomatic.jar \
-          PE -phred33 STND-A_1.fq.gz STND-A_2.fq.gz   \
-          STND-A_1.P.qtrim STND-A_1.U.qtrim \
-          STND-A_2.P.qtrim  STND-A_2.U.qtrim \
-          SLIDINGWINDOW:4:5 LEADING:36 TRAILING:36 MINLEN:25
-
-.
-
-
-    TrimmomaticPE: Started with arguments:
-    -phred33 STND-A_1.fq.gz STND-A_2.fq.gz STND-A_1.P.qtrim STND-A_1.U.qtrim STND-A_2.P.qtrim STND-A_2.U.qtrim SLIDINGWINDOW:4:5 LEADING:36 TRAILING:36 MINLEN:25
-    Multiple cores found: Using 2 threads
-    Input Read Pairs: 3933 Both Surviving: 3504 (89.09%) Forward Only Surviving: 379 (9.64%) Reverse Only Surviving: 26 (0.66%) Dropped: 24 (0.61%)
-    TrimmomaticPE: Completed successfully
-
-## Running FastQC on the quality-trimmed reads
-Normally, after quality trimming, you would confirm the improved read quality statistics by running FASTQC on the quality-trimmed reads.  For example:
-
-    % fastqc *.P.qtrim
-
-and examine the fastqc reports for the quality-trimmed fastq files.
-
-<img src="images/fastqc_report_postTrimming.png" width=600 />
-
-
-Note, in the context of running Trinity, it is not necessary that you manually run quality trimming on all of your reads.  Instead, there are options available in Trinity to include automated trimmomatic trimming as shown above (Trinity parameter --trimmomatic).
-
-
 ## MultiQC - exploring well-organized QC metrics across all data sets
 
 [MultiQC](http://multiqc.info) in useful for exploring quality metrics in bulk across all samples.  Fastqc reports are just one of the data types recognized by MultiQC and you're encouraged to explore it's additional capabilities.
@@ -103,6 +68,42 @@ Examine which files were generated as a result:
 
 
 View the 'multiqc_report.html' via your web browser. Are there any RNA-Seq samples that appear aberrant?
+
+
+## Quality trimming
+
+In the event that quality trimming is required, we recommend using the Trimmomatic software. According to MacManes (2014), light trimming of reads at or below Phred=5 scores can improve upon the final transcriptome assembly.  For example purposes, simply to demonstrate the effects of trimming on this high quality data set, we'll restrict it to the high value of 36, which should remove those initial bases with quality values < 36 and we should see the results of this in a subsequent run of fastqc on the trimmed reads.
+
+Just to get some experience in running Trimmomatic, try executing it on our sample data as follows:
+
+      % java -jar $TRINITY_HOME/trinity-plugins/Trimmomatic/trimmomatic.jar \
+          PE -phred33 GSNO-C_1.fq.gz GSNO-C_2.fq.gz   \
+          GSNO-C_1.P.qtrim GSNO-C_1.U.qtrim \
+          GSNO-C_2.P.qtrim  GSNO-C_2.U.qtrim \
+          SLIDINGWINDOW:4:5 LEADING:36 TRAILING:36 MINLEN:25
+
+.
+
+
+    TrimmomaticPE: Started with arguments:
+    -phred33 GSNO-C_1.fq.gz GSNO-C_2.fq.gz GSNO-C_1.P.qtrim GSNO-C_1.U.qtrim GSNO-C_2.P.qtrim GSNO-C_2.U.qtrim SLIDINGWINDOW:4:5 LEADING:5 TRAILING:5 MINLEN:25
+    Multiple cores found: Using 2 threads
+    Input Read Pairs: 5555 Both Surviving: 4094 (73.70%) Forward Only Surviving: 1461 (26.30%) Reverse Only Surviving: 0 (0.00%) Dropped: 0 (0.00%)
+    TrimmomaticPE: Completed successfully
+
+
+## Running FastQC on the quality-trimmed reads
+Normally, after quality trimming, you would confirm the improved read quality statistics by running FASTQC on the quality-trimmed reads.  For example:
+
+    % fastqc *.P.qtrim
+
+and examine the fastqc reports for the quality-trimmed fastq files.
+
+<img src="images/fastqc_report_postTrimming.png" width=600 />
+
+
+Note, in the context of running Trinity, it is not necessary that you manually run quality trimming on all of your reads.  Instead, there are options available in Trinity to include automated trimmomatic trimming as shown above (Trinity parameter --trimmomatic).
+
 
 
 ## Resources to examine: 
