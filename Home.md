@@ -1,1 +1,4 @@
-Welcome to the RagonInst_Sept2017_Workshop wiki!
+# Introduction to Transcriptomics
+
+Welcome to the workshop on transcriptomics at the Ragon Institute!
+
