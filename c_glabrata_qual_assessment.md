@@ -29,7 +29,7 @@ You can see the files generated as output like so, which lists the files accordi
     -rw-r--r-- 1 transcriptomics workshop 272388 Sep  8 18:24 STND-A_2_fastqc.html
 
 
-This generates an html file containing views into the quality of the reads.  From your apache browser link, visit your workspace/ directory and view the above html files that were generated.
+This generates an html file containing views into the quality of the reads.  From your apache browser link, visit your workspace_denovo/ directory and view the above html files that were generated.
 
 You should see a report like so:  
 

@@ -1,4 +1,3 @@
-
 ## Evaluating the assembly
 
 There are several ways to quantitatively as well as qualitatively assess the overall quality of the assembly, and we outline many of these methods at our [Trinity wiki](https://github.com/trinityrnaseq/trinityrnaseq/wiki/Transcriptome-Assembly-Quality-Assessment).  
@@ -139,9 +138,9 @@ also index the fasta file (generating a corresponding .fai file) using a differe
 
 Download the following data files from your apache link for viewing locally in IGV:
 
-*  Trinity.fasta  (in the workspace/trinity_out_dir/)
+*  Trinity.fasta  (in the workspace_denovo/trinity_out_dir/)
 *  Trinity.fasta.fai  
-*  bowtie2.coordSorted.bam  (in workspace/)
+*  bowtie2.coordSorted.bam  (in workspace_denovo/)
 *  bowtie2.coordSorted.bam.bai 
 
 >Note, if you do not find each of the files listed in your apache browser, try refreshing the page to get a fresh view.  Right-click each of the files and 'save as' to download them to your computer.

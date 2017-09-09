@@ -31,10 +31,12 @@ In addition to the reads, we have a couple of additional files that will be of u
 
 ## Setting up your workspace
 
-Before we begin any data processing, create a 'workspace' directory in your home area, and change to that directory like so:
+Before we begin any data processing, create a 'workspace_denovo' directory in your home area, and change to that directory like so:
 
-    % mkdir workspace
-    % cd workspace
+    % mkdir workspace_denovo
+    % cd workspace_denovo
+
+>Note, we're calling this 'workspace_denovo' because it'll store data and results from our exploration of Trinity de novo assembly.  Later, we'll create a different workspace for our genome-guided assembly efforts.
 
 Next, create shortcuts (symbolic links) to these fastq files for the sake of convenience:
 
