@@ -6,3 +6,5 @@
    *  [Assembly QC and Transcript Quantification](assembly_quality_assessment)
 *  Genome-guided trancriptome assembly using StringTie and Trinity
    *  [Data overview and setup](genome_guided_overview_and_setup)   
+   *  [Tuxedo2: Hisat2 and StringTie](tuxedo2)
+   *  [Genome-guided Trinity](genome_guided_trinity)
