@@ -3,7 +3,6 @@
    *  [Data overview and setup](c_glabrata_overview_and_setup) 
    *  [RNA-Seq Quality Assessment](c_glabrata_qual_assessment)
    *  [Trinity De novo Assembly](trinity_assembly)
-   *  [Expression quantification](expression_quantification)
-   *  [Assembly QC](assembly_quality_assessment)
+   *  [Assembly QC and Transcript Quantification](assembly_quality_assessment)
 *  Genome-guided trancriptome assembly using StringTie and Trinity
    
