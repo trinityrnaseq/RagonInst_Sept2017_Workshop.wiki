@@ -11,6 +11,16 @@ We will be following the tutorials listed in the panel on the right, first targe
 <https://www.youtube.com/embed/fCd6B5HRaZ8>
 
 
+### PacBio SMRT Sequencing
+
+<https://www.youtube.com/embed/v8p4ph2MAvI>
+
+
+### Oxford Nanopore Sequencing
+
+<https://www.youtube.com/embed/GUb1TZvMWsw>
+
+
 
 
 ## Conventions used in tutorials
