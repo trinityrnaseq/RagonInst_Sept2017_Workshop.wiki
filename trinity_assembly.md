@@ -2,19 +2,58 @@
 
 When running Trinity on a set of RNA-Seq data involving multiple samples and replicates per sample, we aim to build a single assembly containing all reads.  Because Trinity requires a lot of RAM and can take hours to days to run on large data sets, we're only going to run Trinity here on a small set of data as a way of getting the 'Trinity experience'.  For downstream analysis (further below), you'll use a Trinity assembly provided to you that is based on having assembled all the reads and took 2 hours to complete.  Your assembly will take ~10 minutes or so.
 
+Trinity can be executed on a single set of reads or on many sets of reads. In the case where there are many samples and replicates, it's easiest to run Trinity using a 'samples' file that describes the individual read sets and relationships among them (ie. different replicates for individual sample types - such as experimental conditions or tissue types).
 
-Try assembling a small subset of 100k reads from the in silico normalized and quality-trimmed reads like so.
+We provided a samples file for use with the C. glabrata data, called 'samples.txt'.
 
-First, take the top 100k reads from each of the paired-ends of one of the samples. Note, since in fastq file format there are 4 lines / sequence record, we'll want to take the top 400k lines of each file to obtain the top 100k reads.
+View the contents of this file like so:
 
-    % head -n400000 insil_norm_ex/wt37_1.P.qtrim.normalized_K25_C50_pctSD200.fq > left.100k.fastq
+    % cat samples.txt
 
-    % head -n400000 insil_norm_ex/wt37_2.P.qtrim.normalized_K25_C50_pctSD200.fq > right.100k.fastq
+.
+
+    GSNO	GSNO-A	GSNO-A_1.fq.gz	GSNO-A_2.fq.gz
+    GSNO	GSNO-B	GSNO-B_1.fq.gz	GSNO-B_2.fq.gz
+    GSNO	GSNO-C	GSNO-C_1.fq.gz	GSNO-C_2.fq.gz
+    STND	STND-A	STND-A_1.fq.gz	STND-A_2.fq.gz
+    STND	STND-B	STND-B_1.fq.gz	STND-B_2.fq.gz
+    STND	STND-C	STND-C_1.fq.gz	STND-C_2.fq.gz
+
 
 Now run Trinity to assemble those reads:
 
-    % $TRINITY_HOME/Trinity --left left.100k.fastq --right right.100k.fastq \
-       --CPU 2 --max_memory 1G --seqType fq --output test_trinity_outdir
+    % Trinity --seqType fq  --samples_file samples.txt  --CPU 2 --max_memory 2G 
+
+
+.
+
+    ______  ____   ____  ____   ____  ______  __ __
+    |      ||    \ |    ||    \ |    ||      ||  |  |
+    |      ||  D  ) |  | |  _  | |  | |      ||  |  |
+    |_|  |_||    /  |  | |  |  | |  | |_|  |_||  ~  |
+      |  |  |    \  |  | |  |  | |  |   |  |  |___, |
+      |  |  |  .  \ |  | |  |  | |  |   |  |  |     |
+      |__|  |__|\_||____||__|__||____|  |__|  |____/
+
+    Left read files: $VAR1 = [
+              'GSNO-A_1.fq.gz',
+              'GSNO-B_1.fq.gz',
+              'GSNO-C_1.fq.gz',
+              'STND-A_1.fq.gz',
+              'STND-B_1.fq.gz',
+              'STND-C_1.fq.gz'
+            ];
+    Right read files: $VAR1 = [
+               'GSNO-A_2.fq.gz',
+               'GSNO-B_2.fq.gz',
+               'GSNO-C_2.fq.gz',
+               'STND-A_2.fq.gz',
+               'STND-B_2.fq.gz',
+               'STND-C_2.fq.gz'
+        ];
+
+    ...
+
 
 Running Trinity on this data set may take ~10 minutes.  You'll see it progress through the various stages, starting with Jellyfish to generate the k-mer catalog, then followed by Inchworm to assemble 'draft' contigs, Chrysalis to cluster the contigs and build de Bruijn graphs, and finally Butterfly for tracing paths through the graphs and reconstructing the final isoform sequences. 
 
@@ -28,16 +67,17 @@ Just to look at the top few lines of the assembled transcript fasta file, you ca
 
 and you can see the Fasta-formatted Trinity output:
 
-    >TRINITY_DN889_c0_g1_i1 len=259 path=[473:0-258] [-1, 473, -2]
-    GAACAATGTCTACACTGTCTTCAACTTGGATGACAAGGAACTTTCATTGGCTCAAGCTAA
-    CTACAATTCATCTCTGAAACCAGATATTGAAGAAATCAAGGATACTGTCCCTAGCGCTGT
-    GCTGGCTCCACAATACTACAACACATTCTCAGCTGACCCAACTGCCACTGCAGTCACTGG
-    TAACATCTTTGCACCAGAGGCCACTATGTCCATGGCTGCTCCAGCTAATGCTTCTAGAAA
-    CTCTTCATTAAACTCTCCT
-    >TRINITY_DN810_c0_g1_i1 len=226 path=[407:0-225] [-1, 407, -2]
-    GATGATATCAACAATGAGACTTGTGAACCAGGTGAAGAAAACTCTTTCTTTGTATGCGAC
-    CTAGGTGAAATTGAAAGATTGTACGCTAACTGGTGGAAAGAACTACCAAGAGTTCAGCCA
-    TTTTACGCTGTCAAGTGTAACCCAGATTTGAAGATAATAAGAAAATTGGCTGACCTCGGA
+    >TRINITY_DN0_c0_g1_i1 len=397 path=[741:0-396] [-1, 741, -2]
+    GCACACTACCGTTCTGTATTGAACAACAGTGAGGTTGTTGACAAGATCGAGCGTTATGTG
+    AAGTCGTACAGCCCTGTTACAGTGGACACATCTAAGCAGTTGGGTGCTATTGCGTCCTTC
+    GAGAAGTTGGCGTTGGAGAATGCCAAGGAGACCGAGGAGATTGTCTCCAAGGAACTAAAG
+    GCTTTGAAGGAGACGTTGGCTAACATAGAGTCTGCTAGACCATTTGACCAGTTGACTGTT
+    GACGAGTTGGTCAAGGCTAAGCCAGAGATCGACGAAAGAGTCGCGGAGTTGGTTAAGAAC
+    GGTAAGTGGGAAATCCCATCGTACTACCAGAAGTTCGGCAACATGTCTGTTATGTGAGGT
+    GCCCCTTGATAATTTTGAAGTTTACAGAATCTCAACT
+    >TRINITY_DN0_c0_g2_i1 len=206 path=[1:0-205] [-1, 1, -2]
+    GAACGGTAGTGTGCAAAATCAACCTCAACTGGCTGTTGCTCTAACTCAAACAGCTGTCTA
+
 
 >Note, the sequences you see will likely be different, as the order of sequences in the output is not deterministic.
 
@@ -45,22 +85,6 @@ The FASTA sequence header for each of the transcripts contains the identifier fo
  
 
 It is often the case that multiple isoforms will be reconstructed for the same 'gene'.  Here, the 'gene' identifier corresponds to the prefix of the transcript identifier, such as 'TRINITY_DN506_c0_g1', and the different isoforms for that 'gene' will contain different isoform numbers in the suffix of the identifier (eg. TRINITY_DN506_c0_g1_i1 and TRINITY_DN506_c0_g1_i2 would be two different isoform sequences reconstructed for the single gene TRINITY_DN506_c0_g1).  It is useful to perform certain downstream analyses, such as differential expression, at both the 'gene' and at the 'isoform' level.
-
-
-##  Switch to using a more complete assembly (provided)
-
-Now that you've gotten the 'Trinity assembly experience', let's switch to using a more complete assembly that was generated using 18M total PE reads (2M per replicate * 3 samples * 3 replicates per sample).  
-
-First, to avoid confusion, delete your 'test_trinity_outdir/' directory, recursively.
-
-    % rm -rf test_trinity_outdir/
-
-Then, copy over the following Trinity assembly to your workspace:
-
-    % cp ~/shared_ro/Trinity.fasta .
-
-We'll use this Trinity.fasta file for all further studies below.
-
 
 
 
