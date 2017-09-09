@@ -399,6 +399,10 @@ Try plotting the ExN50 statistics:
 
 The above command will generate a pdf file 'ExN50.stats.plot.pdf' containing the plot of N50 contig length vs. percent of expression data. View the pdf file within your browser via the apache link.
 
+<img src="images/ExN50-Cglabrata_small.png" width=300>
+
+The above ExN50 plot is not terribly meaningful because this small demo data set is far from representative of a typical rna-seq data set.  An ExN50 plot for a larger sampling of these C. glabrata rna-seq data provides the following plot:
+
 <img src="images/ExN50_plot.png" width=600 />
 
 
