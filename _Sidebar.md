@@ -5,4 +5,4 @@
    *  [Trinity De novo Assembly](trinity_assembly)
    *  [Assembly QC and Transcript Quantification](assembly_quality_assessment)
 *  Genome-guided trancriptome assembly using StringTie and Trinity
-   
+   *  [Data overview and setup](genome_guided_overview_and_setup)   
