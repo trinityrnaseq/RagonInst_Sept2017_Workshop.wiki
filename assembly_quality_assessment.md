@@ -316,7 +316,8 @@ Now build an expression matrix like so:
     % ${TRINITY_HOME}/util/abundance_estimates_to_matrix.pl \
         --est_method salmon \
         --quant_files quant_files.txt \
-        --name_sample_by_basedir
+        --name_sample_by_basedir \
+        --out_prefix salmon
 
 
 Check to see the new output files generated (hint:  'ls -ltr').   You should find an expression matrix 'salmon.TMM.EXPR.matrix' and a counts matrix 'salmon.counts.matrix'.
