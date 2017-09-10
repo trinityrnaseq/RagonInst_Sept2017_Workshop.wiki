@@ -244,7 +244,7 @@ Although we outline above several of the reasons for why the contig N50 statisti
 
 Before we're able to compute the ExN50 statistic, we need to quantitate expression values for our transcripts in each of our samples.  For quantitation, we're going to use the 'salmon' software.  The Trinity software suite includes a utility that will run salmon on each of the samples as listed in our 'samples.txt' file:
 
-    % ${TRINITY_HOME}/util/align_and_estimate_abundance.pl --seqType fq
+    % ${TRINITY_HOME}/util/align_and_estimate_abundance.pl --seqType fq \
         --samples_file samples.txt \
         --transcripts Trinity.fasta \
         --est_method salmon \
