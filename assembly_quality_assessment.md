@@ -190,7 +190,6 @@ Examine the format of the blastx output file:
 
     # Fields: query id, subject id, % identity, alignment length, mismatches, gap opens, q. start, q. end, s. start, s. end, evalue, bit score
 
-        (query)             (db-hit)   (per-id)                           (E-value)
     TRINITY_DN0_c0_g1_i1	ATP7_KLULA	66.10	118	40	0	1	354	57	174	1e-54	 167
     TRINITY_DN0_c0_g2_i1	ATP7_KLULA	80.00	60	12	0	182	3	1	60	2e-29	99.8
     TRINITY_DN11_c0_g1_i1	RS13_YEAST	97.35	151	4	0	496	44	1	151	1e-103	 293
