@@ -125,7 +125,7 @@ Generally, in a high quality assembly, you would expect to see at least ~70% and
 
 Every assembled transcript is only as valid as the reads that support it.  If you ever want to examine the read support for one of your favorite transcripts, you could do this using the IGV browser.
 
-Try setting up IGV on your machine by visiting [the IGV website](http://software.broadinstitute.org/software/igv/download) and clicking on oen of the Java Web Start icons in the middle of the page.  For most of you, the 'Launch with 2GB' webstart button should be appropriate.
+Try setting up IGV on your machine by visiting [the IGV website](http://software.broadinstitute.org/software/igv/download) and clicking on one of the Java Web Start icons in the middle of the page.  For most of you, the 'Launch with 2GB' webstart button should be appropriate.
 
 In order to view the bam file in IGV, it needs to first be indexed.  
 
