@@ -75,15 +75,15 @@ Examine which files were generated as a result:
 
 ## Quality trimming
 
-In the event that quality trimming is required, we recommend using the Trimmomatic software. According to MacManes (2014), light trimming of reads at or below Phred=5 scores can improve upon the final transcriptome assembly.  For example purposes, simply to demonstrate the effects of trimming on this high quality data set, we'll restrict it to the high value of 36, which should remove those initial bases with quality values < 36 and we should see the results of this in a subsequent run of fastqc on the trimmed reads.
+In the event that quality trimming is required, we recommend using the Trimmomatic software. According to MacManes (2014), light trimming of reads at or below Phred=5 scores can improve upon the final transcriptome assembly.
 
-Just to get some experience in running Trimmomatic, try executing it on our sample data as follows:
+Try executing Trimmomatic on our outlier sample data as follows:
 
       % java -jar $TRINITY_HOME/trinity-plugins/Trimmomatic/trimmomatic.jar \
           PE -phred33 GSNO-C_1.fq.gz GSNO-C_2.fq.gz   \
           GSNO-C_1.P.qtrim GSNO-C_1.U.qtrim \
           GSNO-C_2.P.qtrim  GSNO-C_2.U.qtrim \
-          SLIDINGWINDOW:4:5 LEADING:36 TRAILING:36 MINLEN:25
+          SLIDINGWINDOW:4:5 LEADING:5 TRAILING:5 MINLEN:25
 
 .
 
