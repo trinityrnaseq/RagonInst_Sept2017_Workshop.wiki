@@ -84,8 +84,6 @@ We now move into the section containing more meaningful metrics for evaluating y
 
 A high quality transcriptome assembly is expected to have strong representation of the reads input to the assembler.  By aligning the RNA-Seq reads back to the transcriptome assembly, we can quantify read representation.  In Trinity, we have a script that will count the number of reads that are found as properly paired alignments in addition to those that align to separate contigs (improperly paired), in addition to those cases where only one of the paired reads (the left or the right read of the pair) aligns to a contig.  Run the following, first using bowtie2 to generate alignments and then counting the number of reads according to alignment configurations:
 
->Note, for the sake of time and compute resources, we'll run this on the small set of reads we extracted earlier, but normally you would run this on each of your sets of reads.
-
 
 First build a bowtie2 index for the Trinity assembly:
 
