@@ -360,7 +360,7 @@ Now that we have our expression matrix, we can examine our assembly ExN50 statis
 
 Compute the ExN50 values like so:
 
-    % $TRINITY_HOME/util/misc/contig_ExN50_statistic.pl Trinity_trans.TMM.EXPR.matrix \
+    % $TRINITY_HOME/util/misc/contig_ExN50_statistic.pl salmon.TMM.EXPR.matrix \
          Trinity.fasta > ExN50.stats
 
 View the contents of the above output file:
