@@ -92,7 +92,7 @@ First build a bowtie2 index for the Trinity assembly:
 
 Next align the reads to the Trinity assembly and generate a readname-sorted bam file:
 
-    % bowtie2 --local --no-unal -x trinity_out_dir/Trinity.fasta \
+    % bowtie2 --local --no-unal -x Trinity.fasta \
         -q -1 STND-A_1.fq.gz -2 STND-A_2.fq.gz | \
         samtools view -Sb | samtools sort -o bowtie2.bam
 
