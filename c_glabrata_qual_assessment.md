@@ -105,7 +105,7 @@ and examine the fastqc reports for the quality-trimmed fastq files.
 <img src="images/fastqc_report_postTrimming.png" width=600 />
 
 
-Note, in the context of running Trinity, it is not necessary that you manually run quality trimming on all of your reads.  Instead, there are options available in Trinity to include automated trimmomatic trimming as shown above (Trinity parameter --trimmomatic).
+>Note, in the context of running Trinity, it is not necessary that you manually run quality trimming on all of your reads.  Instead, there are options available in Trinity to include automated trimmomatic trimming as shown above (Trinity parameter --trimmomatic).
 
 
 
