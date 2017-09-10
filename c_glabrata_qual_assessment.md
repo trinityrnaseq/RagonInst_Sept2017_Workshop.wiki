@@ -67,7 +67,10 @@ Examine which files were generated as a result:
     drwxr-xr-x 2 transcriptomics workshop    4096 Sep  8 18:56 multiqc_data
 
 
-View the 'multiqc_report.html' via your web browser. Are there any RNA-Seq samples that appear aberrant?
+>View the 'multiqc_report.html' via your web browser. Are there any RNA-Seq samples that appear aberrant?
+
+<img src="images/MultiQC.png">
+
 
 
 ## Quality trimming
