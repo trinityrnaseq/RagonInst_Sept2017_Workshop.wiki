@@ -3,9 +3,11 @@
 There are several ways to quantitatively as well as qualitatively assess the overall quality of the assembly, and we outline many of these methods at our [Trinity wiki](https://github.com/trinityrnaseq/trinityrnaseq/wiki/Transcriptome-Assembly-Quality-Assessment).  
 
 
-For convenience, create a symbolic link to the Trinity.fasta file from within your workspace_denovo/ directory:
+For convenience, copy the Trinity.fasta file from the trinity_out_dir/ to your workspace_denovo/ directory.
 
-    %  ln -s trinity_out_dir/Trinity.fasta
+Assuming you're currently in your workspace_denovo/ directory (hint: verify using 'pwd'), you can run the following:
+
+    %  cp trinity_out_dir/Trinity.fasta .
 
 
 ### Assembly Statistics that are *NOT* very useful
@@ -135,13 +137,13 @@ Index the bam file (generating a corresponding .bai file) like so:
 
 also index the fasta file (generating a corresponding .fai file) using a different command:
 
-    % samtools faidx trinity_out_dir/Trinity.fasta
+    % samtools faidx Trinity.fasta
 
 Download the following data files from your apache link for viewing locally in IGV:
 
-*  Trinity.fasta  (in the workspace_denovo/trinity_out_dir/)
+*  Trinity.fasta 
 *  Trinity.fasta.fai  
-*  bowtie2.coordSorted.bam  (in workspace_denovo/)
+*  bowtie2.coordSorted.bam
 *  bowtie2.coordSorted.bam.bai 
 
 >Note, if you do not find each of the files listed in your apache browser, try refreshing the page to get a fresh view.  Right-click each of the files and 'save as' to download them to your computer.
