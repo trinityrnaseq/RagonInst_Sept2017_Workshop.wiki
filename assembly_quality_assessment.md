@@ -3,6 +3,11 @@
 There are several ways to quantitatively as well as qualitatively assess the overall quality of the assembly, and we outline many of these methods at our [Trinity wiki](https://github.com/trinityrnaseq/trinityrnaseq/wiki/Transcriptome-Assembly-Quality-Assessment).  
 
 
+For convenience, create a symbolic link to the Trinity.fasta file from within your workspace_denovo/ directory:
+
+    %  ln -s trinity_out_dir/Trinity.fasta
+
+
 ### Assembly Statistics that are *NOT* very useful
 
 You can count the number of assembled transcripts by using 'grep' to retrieve only the FASTA header lines and piping that output into 'wc' (word count utility) with the '-l' parameter to just count the number of lines.
