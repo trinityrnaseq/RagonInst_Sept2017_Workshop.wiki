@@ -240,6 +240,7 @@ We'll explore some additional metrics that are useful in assessing the assembly 
 
 Although we outline above several of the reasons for why the contig N50 statistic is not a useful metric of assembly quality, below we describe the use of an alternative statistic - the ExN50 value, which we assert is more useful in assessing the quality of the transcriptome assembly. The ExN50 indicates the N50 contig statistic (as earlier) but restricted to the top most highly expressed transcripts.
 
+#### Transcript Quantitation
 
 Before we're able to compute the ExN50 statistic, we need to quantitate expression values for our transcripts in each of our samples.  For quantitation, we're going to use the 'salmon' software.  The Trinity software suite includes a utility that will run salmon on each of the samples as listed in our 'samples.txt' file:
 
@@ -290,6 +291,9 @@ Within you should find 'quant.sf' and 'quant.sf.genes', corresponding to the tra
 
 
 The 'NumReads' column provides the count of reads that are assigned to the corresponding transcript, and the 'TPM' column provides the normalized expression value as 'transcripts per million'.
+
+
+#### Constructing an Expression Matrix
 
 In the following steps, we'll create matrix files containing the counts and expression values as transcripts vs. samples.  To do this, we first create a list of the 'quant.sf' files corresponding to our samples:
 
@@ -347,6 +351,8 @@ Examine the top of the counts matrix:
 
 Why might some values be showing up as having fractional values?
 
+
+#### Exploring the ExN50 Statistics
 
 Now that we have our expression matrix, we can examine our assembly ExN50 statistics:
 
