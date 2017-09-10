@@ -32,7 +32,7 @@ The above command limits the intron length to 5k only because our 'minigenome' w
 
 Examine the contents of the bam file using 'samtools':
 
-%  samtools view alignments.hisat2.bam | head
+    %  samtools view alignments.hisat2.bam | head
 
 .
 
