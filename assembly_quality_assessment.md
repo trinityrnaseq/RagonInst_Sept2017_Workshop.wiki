@@ -176,7 +176,7 @@ Before we can perform a blast search against this protein database, we must firs
 
 Now we can perform a blast search.  The 'blastx' utility in the BLAST suite of search tools uses a nucleotide sequence as a query and searches for matches against a protein database examining each of the six possible reading frames in the transcript sequence.
 
-    % blastx -query trinity_out_dir/Trinity.fasta -db mini_sprot.pep \
+    % blastx -query Trinity.fasta -db mini_sprot.pep \
         -out blastx.outfmt6 -evalue 1e-20 \
         -num_threads 2 -max_target_seqs 1 -outfmt 6
 
@@ -205,9 +205,9 @@ Examine the format of the blastx output file:
 Based on the length of the transcript match in comparison to the length of the swissprot protein sequence, we can identify and count those transcripts that are considered full-length or nearly full-length.  The following script tabulates the counts of transcripts according to bins of percent protein length covered: 
 
 
-    ${TRINITY_HOME}//util/analyze_blastPlus_topHit_coverage.pl blastx.outfmt6 \
-       trinity_out_dir/Trinity.fasta mini_sprot.pep \
-       | column -t 
+    ${TRINITY_HOME}/util/analyze_blastPlus_topHit_coverage.pl blastx.outfmt6 \
+        Trinity.fasta mini_sprot.pep \
+        | column -t 
 
 .
 
@@ -245,7 +245,7 @@ Before we're able to compute the ExN50 statistic, we need to quantitate expressi
 
     % util/align_and_estimate_abundance.pl --seqType fq
         --samples_file samples.txt \
-        --transcripts trinity_out_dir/Trinity.fasta \
+        --transcripts Trinity.fasta \
         --est_method salmon \
         --trinity_mode \
         --prep_reference 
