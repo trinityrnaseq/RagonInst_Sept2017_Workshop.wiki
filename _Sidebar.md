@@ -8,3 +8,5 @@
    *  [Data overview and setup](genome_guided_overview_and_setup)   
    *  [Tuxedo2: Hisat2 and StringTie](tuxedo2)
    *  [Genome-guided Trinity](genome_guided_trinity)
+* [RNA-Seq tools and resources](rna-seq_tools_and_resources)
+
