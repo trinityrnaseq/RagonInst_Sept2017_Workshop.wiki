@@ -5,21 +5,21 @@ This RNA-Seq workshop leveraged the following software tools and resources.
 
 ## Software
 
-*  [FastQC] quality assessment: (https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) <https://www.bioinformatics.babraham.ac.uk/projects/fastqc/>
+*  [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) <https://www.bioinformatics.babraham.ac.uk/projects/fastqc/>
 
-*  [MultiQC] multi-sample aggregation of quality assessment reports: (http://multiqc.info/) <http://multiqc.info/>
+*  [MultiQC](http://multiqc.info/) multi-sample aggregation of quality assessment reports: <http://multiqc.info/>
 
-*  [Samtools] utility for operating on SAM and BAM files: (http://www.htslib.org/) <http://www.htslib.org/>
+*  [Samtools](http://www.htslib.org/) utility for operating on SAM and BAM files: <http://www.htslib.org/>
 
-*  [Bowtie2] for NGS read alignment: (http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) <http://bowtie-bio.sourceforge.net/bowtie2/index.shtml>
+*  [Bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) for NGS read alignment: <http://bowtie-bio.sourceforge.net/bowtie2/index.shtml>
 
-*  [Trinity] for de novo RNA-Seq assembly: (http://trinityrnaseq.github.io) <http://trinityrnaseq.github.io>
+*  [Trinity](http://trinityrnaseq.github.io) for de novo RNA-Seq assembly: <http://trinityrnaseq.github.io>
 
-*  [Salmon] for expression quantification: (https://combine-lab.github.io/salmon/) <https://combine-lab.github.io/salmon/>
+*  [Salmon](https://combine-lab.github.io/salmon/) for expression quantification: <https://combine-lab.github.io/salmon/>
 
-*  [Hisat2] for spliced read genome alignment: (https://ccb.jhu.edu/software/hisat2/index.shtml) <https://ccb.jhu.edu/software/hisat2/index.shtml>
+*  [Hisat2](https://ccb.jhu.edu/software/hisat2/index.shtml) for spliced read genome alignment: <https://ccb.jhu.edu/software/hisat2/index.shtml>
 
-*  [StringTie] for genome-guided transcript reconstruction: (https://ccb.jhu.edu/software/stringtie/) <https://ccb.jhu.edu/software/stringtie/>
+*  [StringTie](https://ccb.jhu.edu/software/stringtie/) for genome-guided transcript reconstruction:  <https://ccb.jhu.edu/software/stringtie/>
 
 
 
