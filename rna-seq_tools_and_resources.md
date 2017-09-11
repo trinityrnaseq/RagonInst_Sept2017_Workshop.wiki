@@ -5,21 +5,21 @@ This RNA-Seq workshop leveraged the following software tools and resources.
 
 ## Software
 
-*  [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
+*  [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) <https://www.bioinformatics.babraham.ac.uk/projects/fastqc/>
 
-*  [MultiQC](http://multiqc.info/)
+*  [MultiQC](http://multiqc.info/) <http://multiqc.info/>
 
-*  [Samtools](http://www.htslib.org/)
+*  [Samtools](http://www.htslib.org/) <http://www.htslib.org/>
 
-*  [Bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml)
+*  [Bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) <http://bowtie-bio.sourceforge.net/bowtie2/index.shtml>
 
-*  [Trinity](http://trinityrnaseq.github.io)
+*  [Trinity](http://trinityrnaseq.github.io) <http://trinityrnaseq.github.io>
 
-*  [Salmon](https://combine-lab.github.io/salmon/)
+*  [Salmon](https://combine-lab.github.io/salmon/) <https://combine-lab.github.io/salmon/>
 
-*  [Hisat2](https://ccb.jhu.edu/software/hisat2/index.shtml)
+*  [Hisat2](https://ccb.jhu.edu/software/hisat2/index.shtml) <https://ccb.jhu.edu/software/hisat2/index.shtml>
 
-*  [StringTie](https://ccb.jhu.edu/software/stringtie/)
+*  [StringTie](https://ccb.jhu.edu/software/stringtie/) <https://ccb.jhu.edu/software/stringtie/>
 
 
 
