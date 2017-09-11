@@ -5,7 +5,7 @@ This RNA-Seq workshop leveraged the following software tools and resources.
 
 ## Software
 
-*  [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) <https://www.bioinformatics.babraham.ac.uk/projects/fastqc/>
+*  [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) for read quality assessment: <https://www.bioinformatics.babraham.ac.uk/projects/fastqc/>
 
 *  [MultiQC](http://multiqc.info/) multi-sample aggregation of quality assessment reports: <http://multiqc.info/>
 
