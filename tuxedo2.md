@@ -88,6 +88,7 @@ Notice that in addition to reconstructing transcripts, StringTie also provides e
 
 >Load the stringtie.gtf file into IGV.  How do the stringtie transcript structures compare to the reference transcripts?
 
-
+    %  samtools index alignments.hisat2.bam
+    %  samtools faidx minigenome.fa
 
 
