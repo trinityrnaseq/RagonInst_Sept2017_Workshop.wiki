@@ -1,6 +1,6 @@
 # Introduction to Transcriptomics
 
-Welcome to the workshop on transcriptomics at the Ragon Institute!
+Welcome to the [workshop on transcriptomics at the Ragon Institute](http://evomics.org/workshops/2017-workshop-on-transcriptomics-harvard-university)!
 
 We will be following the tutorials listed in the panel on the right, first targeting de novo transcriptome assembly using Trinity, and then genome-guided transcriptome assembly using StringTie or Trinity in genome-guided mode.
 
