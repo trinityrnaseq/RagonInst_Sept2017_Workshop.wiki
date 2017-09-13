@@ -1,6 +1,6 @@
 # Tuxedo2
 
-The Tuxedo2 protocol involves first aligning reads to the genome using hisat2, followed by transcript reconstruction using StringTie.
+The [Tuxedo2 protocol](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5032908/) involves first aligning reads to the genome using hisat2, followed by transcript reconstruction using StringTie.
 
 ## Aligning reads to the genome using Hisat2
 
@@ -54,10 +54,30 @@ Examine the contents of the bam file using 'samtools':
 
 <img src="images/DecodingSamFlags.png">
 
+### Examine read alignments in [IGV](http://software.broadinstitute.org/software/igv/)
 
+Before we can view the alignments, we need to index the bam file like so:
 
->Examine the reads aligned to the genome using IGV. Download the minigenome.fa and .gtf files along with alignments.hisat2.bam file.   Don't forget to first index the .bam (to .bai) and .fa (to .fai) files before loading into IGV.  (Do you remember the indexing commands for .bam and .fa files?  hint: use 'samtools')
+    %  samtools index alignments.hisat2.bam
 
+    (which create an alignments.hisat2.bam.bai index file)
+
+Also, we need to index the minigenome.fa file like so:
+
+    % samtools faidx minigenome.fa
+
+     (which creates a minigenome.fa.fai index file)
+
+Download the following files onto your laptop:
+
+    minigenome.fa
+    minigenome.fa.fai
+    minigenome.gtf
+    alignments.hisat2.bam
+    alignments.hisat2.bam.bai
+
+>Load the minigenome.fa file into IGV via the 'Genomes->Load genome from file' menu option.
+>Load the alignments.hisat2.bam and minigenome.gtf via 'File->Load from file' menu option.
 
 ## Transcript reconstruction using StringTie
 
@@ -86,9 +106,6 @@ Examine the stringtie.gtf output:
 
 Notice that in addition to reconstructing transcripts, StringTie also provides expression values in TPM and FPKM values along with read coverage stats for the transcript and individual exons.
 
->Load the stringtie.gtf file into IGV.  How do the stringtie transcript structures compare to the reference transcripts?
-
-    %  samtools index alignments.hisat2.bam
-    %  samtools faidx minigenome.fa
+>Download and load the stringtie.gtf file into IGV.  How do the stringtie transcript structures compare to the reference transcripts?
 
 
