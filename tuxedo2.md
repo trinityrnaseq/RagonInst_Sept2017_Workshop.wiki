@@ -80,6 +80,9 @@ Download the following files onto your laptop:
 
 >Load the alignments.hisat2.bam and minigenome.gtf via 'File->Load from file' menu option.
 
+<img src="images/IGV_minigenome.png">
+
+
 ## Transcript reconstruction from read alignments using StringTie
 
 StringTie reconstructs transcripts from the aligned reads, leveraging the .bam file as input, and generating a GTF file containing transcript structures as output.
