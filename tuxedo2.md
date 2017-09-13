@@ -60,7 +60,7 @@ Before we can view the alignments, we need to index the bam file like so:
 
     %  samtools index alignments.hisat2.bam
 
-    (which create an alignments.hisat2.bam.bai index file)
+    (which creates an alignments.hisat2.bam.bai index file)
 
 Also, we need to index the minigenome.fa file like so:
 
