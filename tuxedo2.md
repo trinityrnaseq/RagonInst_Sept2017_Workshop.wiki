@@ -79,7 +79,7 @@ Download the following files onto your laptop:
 >Load the minigenome.fa file into IGV via the 'Genomes->Load genome from file' menu option.
 >Load the alignments.hisat2.bam and minigenome.gtf via 'File->Load from file' menu option.
 
-## Transcript reconstruction using StringTie
+## Transcript reconstruction from read alignments using StringTie
 
 StringTie reconstructs transcripts from the aligned reads, leveraging the .bam file as input, and generating a GTF file containing transcript structures as output.
 
@@ -107,5 +107,12 @@ Examine the stringtie.gtf output:
 Notice that in addition to reconstructing transcripts, StringTie also provides expression values in TPM and FPKM values along with read coverage stats for the transcript and individual exons.
 
 >Download and load the stringtie.gtf file into IGV.  How do the stringtie transcript structures compare to the reference transcripts?
+
+### Notes on using StringTie on typical data sets involving multiple biological replicates.
+
+*  if/when you have multiple biological replicates, run Hisat2/StringTie on each biological replicate separately to generate replicate-specific GTF files, then use 'stringtie merge' to merge the multiple gtf files into a single final gtf file.
+
+*  consider including the reference annotation gtf file as a guide to help with transcript reconstruction.  (ie. stringtie -G reference.gtf ...).  If new isoforms are evident in the read alignments, they'll be integrated into the reference transcript annotations to generate a new comprehensive transcript set that includes the original annotations.
+
 
 
