@@ -10,7 +10,9 @@ The data set that we'll be leveraging for this application are human RNA-Seq dat
 
 ## Data Overview
 
-The data sets we'll use for genome-guided assembly are located at:
+>All data are available for download on GitHub at <https://github.com/trinityrnaseq/RagonInst_Sept2017_Workshop/tree/master/data/mini_humanX>
+
+The data sets we'll use for genome-guided assembly are located on our Amazon VM at:
 
     % ls ~/workshop_materials/transcriptomics/mini_humanX/
 
