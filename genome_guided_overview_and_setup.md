@@ -67,6 +67,6 @@ At this point, you're familiar with FASTA (.fa) files and FASTQ (.fq) files.  Th
     minigenome	hg38_refGene	exon	3651	3738	0.000000	+	.	gene_id "CSF2RA"; transcript_id "CSF2RA^NM_172246";  gene_name "CSF2RA"; product "granulocyte-macrophage colony-stimulating factor receptor subunit alpha isoform b precursor"; orig_coord_info "chrX,NM_172246,1274755,1274842,+";
     minigenome	hg38_refGene	exon	3651	3714	0.000000	+	.	gene_id "CSF2RA"; transcript_id "CSF2RA^NM_172245";  gene_name "CSF2RA"; product "granulocyte-macrophage colony-stimulating factor receptor subunit alpha isoform a precursor"; orig_coord_info "chrX,NM_172245,1274755,1274818,+";
 
-GTF format is a popular way to store genome feature annotations.
+[GTF](http://www.ensembl.org/info/website/upload/gff.html) format is a popular way to store genome feature annotations.
 
 
