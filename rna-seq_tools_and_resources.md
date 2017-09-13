@@ -23,8 +23,11 @@ This RNA-Seq workshop leveraged the following software tools and resources.
 
 
 
-## Reviews
+## Reviews and Protocols
 
+* [Tuxedo2 Protocol for genome-guided transcriptome studies - Hisat2 and StringTie](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5032908/)
+
+* [Protocol for genome-free based transcriptome studies using Trinity](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3875132/)
 
 *  [Next-generation transcriptome assembly. Martin JA., Wang Z. Nat Rev Genet. 2011](https://www.nature.com/nrg/journal/v12/n10/full/nrg3068.html) [pdf link](http://www.csbio.unc.edu/mcmillan/Media/MartinNatureReview2011.pdf)
 
