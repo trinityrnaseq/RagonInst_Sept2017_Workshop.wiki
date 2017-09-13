@@ -77,6 +77,7 @@ Download the following files onto your laptop:
     alignments.hisat2.bam.bai
 
 >Load the minigenome.fa file into IGV via the 'Genomes->Load genome from file' menu option.
+
 >Load the alignments.hisat2.bam and minigenome.gtf via 'File->Load from file' menu option.
 
 ## Transcript reconstruction from read alignments using StringTie
